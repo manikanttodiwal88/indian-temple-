@@ -1,0 +1,111 @@
+@font-face{
+    font-family: neue;
+    src: url(./NeueMachina-Regular.woff2);
+}
+@font-face {
+    font-family:man;
+    src: url(./Manrope-VariableFont_wght.woff2);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: 0;
+    color: white;
+}
+
+html,body{
+    height:100%;
+    width:100%;
+}
+body {
+    background-color: #111;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 70px;
+    position: fixed;
+    width:90%;
+
+}
+
+.nav1{
+    display: flex;
+    align-items: flex-end;
+    gap: 18px;
+    
+    
+}
+
+.nav1 img{
+    height:40px ;
+
+}
+
+.nav1 h4{
+    font-family: neue;
+    font-size: 14px;
+    font-weight: 100;
+    line-height: 1.1;
+}
+
+.nav2{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+
+}
+
+.nav2 img{
+    height:20px ;
+}
+
+.nav2 h4{
+    font-family: man;
+    font-size: 14px;
+    font-weight: 900;
+}
+
+.nav2 h4 i{
+font-size: 20px;
+}
+
+.nav3{
+    display: none;
+    gap: 30px;
+    align-items: center;
+
+}
+
+.nav3 img{
+    height:20px ;
+}
+
+.nav3 h4{
+    font-family: man;
+    font-size: 14px;
+    font-weight: 900;
+}
+
+@media (max-width:600px){
+    nav{
+        padding: 13px 20px;
+    }
+    .nav1 img{
+        height: 30px;
+    }
+    .nav1{
+       font-size: 12px;
+    }
+
+    .nav2{
+       display: none; 
+    }
+    .nav3{
+        display: flex;
+    }
+
+}
